@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Reviewed SpotBugs findings that are not defects. Every other finding at the lowest threshold fails the build.
+
+  EI_EXPOSE_REP, EI_EXPOSE_REP2: services receive their collaborators by constructor and immutable
+  value objects hold unmodifiable collections. Arrays are copied wherever they are stored or returned.
+
+  SQL_*: the statements are assembled only from constants, enum names and placeholder lists.
+  Every caller-supplied value is a bound parameter.
+
+  THROWS_METHOD_THROWS_RUNTIMEEXCEPTION: Database.failure rethrows the typed persistence failure on purpose.
+-->
+<FindBugsFilter>
+  <Match>
+    <Bug pattern="EI_EXPOSE_REP,EI_EXPOSE_REP2"/>
+  </Match>
+  <Match>
+    <Bug pattern="SQL_PREPARED_STATEMENT_GENERATED_FROM_NONCONSTANT_STRING,SQL_NONCONSTANT_STRING_PASSED_TO_EXECUTE"/>
+    <Or>
+      <Class name="com.kladero.veratag.opencms.persistence.ContentOverviewRepository"/>
+      <Class name="~com\.kladero\.veratag\.opencms\.persistence\.DisclosureRepository.*"/>
+      <Class name="~com\.kladero\.veratag\.opencms\.persistence\.MigrationRunner.*"/>
+    </Or>
+  </Match>
+  <Match>
+    <Bug pattern="THROWS_METHOD_THROWS_RUNTIMEEXCEPTION"/>
+    <Class name="com.kladero.veratag.opencms.persistence.Database"/>
+  </Match>
+</FindBugsFilter>

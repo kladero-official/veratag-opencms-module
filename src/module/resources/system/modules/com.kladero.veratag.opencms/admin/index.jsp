@@ -1,0 +1,1 @@
+<%@ page pageEncoding="UTF-8" trimDirectiveWhitespaces="true" import="org.opencms.jsp.CmsJspBean,com.kladero.veratag.opencms.host.AdminShell" %><% CmsJspBean bean = new CmsJspBean(); bean.init(pageContext, request, response); AdminShell.render(bean.getCmsObject(), request, response); %>

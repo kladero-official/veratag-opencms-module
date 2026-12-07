@@ -1,0 +1,5 @@
+{
+  "opencms": "alkacon/opencms-docker@sha256:2d0e3060ee37c0d4728148a8b0026fb94824c4de01e1e81560c65bf50427e02e",
+  "node": "node@sha256:048ed02c5fd52e86fda6fbd2f6a76cf0d4492fd6c6fee9e2c463ed5108da0e34",
+  "maven": "maven@sha256:6fdc855a6ed81d288ca7ca37ac6ff5e9308b612485c0801d70b25a858c83d237"
+}

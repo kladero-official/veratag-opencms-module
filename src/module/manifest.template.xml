@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export>
+  <info>
+    <creator>Admin</creator>
+    <opencms_version>22.0</opencms_version>
+    <createdate>Wed, 01 Jan 2020 00:00:00 GMT</createdate>
+    <infoproject>Offline</infoproject>
+    <export_version>10</export_version>
+  </info>
+  <module>
+    <name>com.kladero.veratag.opencms</name>
+    <nicename>vera[tag]</nicename>
+    <group>Kladero</group>
+    <class>com.kladero.veratag.opencms.host.ModuleLifecycle</class>
+    <site>/</site>
+    <export-mode name="default"/>
+    <description>Synchronize and serve verifiable content disclosures on published pages.</description>
+    <version>@VERSION@</version>
+    <authorname>Kladero GmbH</authorname>
+    <authoremail/>
+    <datecreated>Wed, 01 Jan 2020 00:00:00 GMT</datecreated>
+    <userinstalled/>
+    <dateinstalled/>
+    <dependencies/>
+    <exportpoints>
+      <exportpoint uri="/system/modules/com.kladero.veratag.opencms/lib/" destination="WEB-INF/lib/"/>
+    </exportpoints>
+    <resources>
+      <resource uri="/system/modules/com.kladero.veratag.opencms/"/>
+    </resources>
+    <excluderesources/>
+    <parameters/>
+  </module>
+  <files>
+@FILES@
+  </files>
+</export>
