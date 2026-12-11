@@ -14,7 +14,7 @@
     <class>com.kladero.veratag.opencms.host.ModuleLifecycle</class>
     <site>/</site>
     <export-mode name="default"/>
-    <description>Synchronize and serve verifiable content disclosures on published pages.</description>
+    <description>Synchronizes AI content disclosures with the vera[tag] platform and serves language-aware disclosures on OpenCms sites.</description>
     <version>@VERSION@</version>
     <authorname>Kladero GmbH</authorname>
     <authoremail/>

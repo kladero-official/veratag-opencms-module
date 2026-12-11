@@ -237,7 +237,7 @@ SOFTWARE.
 H2 Database Engine 2.4.240  -  MPL-2.0 (offered as MPL-2.0 or EPL-1.0)  -  https://h2database.com
 ------------------------------------------------------------------------------
 Source code of this version: https://repo1.maven.org/maven2/com/h2database/h2/2.4.240/h2-2.4.240-sources.jar
-The module build only renames its Java packages: https://github.com/kladero/veratag-opencms-module/blob/main/pom.xml
+The module build only renames its Java packages: https://github.com/kladero-official/veratag-opencms-module/blob/main/pom.xml
 
 Mozilla Public License Version 2.0
 ==================================
@@ -616,7 +616,7 @@ defined by the Mozilla Public License, v. 2.0.
 Jackson Core 2.20.1  -  Apache-2.0  -  https://github.com/FasterXML/jackson-core
 ------------------------------------------------------------------------------
 Source code of this version: https://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.20.1/jackson-core-2.20.1-sources.jar
-The module build only renames its Java packages: https://github.com/kladero/veratag-opencms-module/blob/main/pom.xml
+The module build only renames its Java packages: https://github.com/kladero-official/veratag-opencms-module/blob/main/pom.xml
 
 Apache License
                            Version 2.0, January 2004

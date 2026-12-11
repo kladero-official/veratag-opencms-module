@@ -2,12 +2,12 @@
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
   <modelVersion>4.0.0</modelVersion>
   <groupId>com.kladero</groupId><artifactId>veratag-opencms-module</artifactId><version>${revision}</version><packaging>jar</packaging>
-  <name>vera[tag] for OpenCms</name><description>Synchronize and serve verifiable content disclosures on published pages.</description>
-  <url>https://github.com/kladero/veratag-opencms-module</url>
+  <name>vera[tag] for OpenCms</name><description>Synchronizes AI content disclosures with the vera[tag] platform and serves language-aware disclosures on OpenCms sites.</description>
+  <url>https://github.com/kladero-official/veratag-opencms-module</url>
   <licenses><license><name>GPL-2.0-or-later</name><url>https://www.gnu.org/licenses/old-licenses/gpl-2.0.html</url></license></licenses>
   <organization><name>Kladero GmbH</name><url>https://kladero.com</url></organization>
-  <scm><url>https://github.com/kladero/veratag-opencms-module</url><connection>scm:git:https://github.com/kladero/veratag-opencms-module.git</connection></scm>
-  <issueManagement><system>GitHub</system><url>https://github.com/kladero/veratag-opencms-module/issues</url></issueManagement>
+  <scm><url>https://github.com/kladero-official/veratag-opencms-module</url><connection>scm:git:https://github.com/kladero-official/veratag-opencms-module.git</connection></scm>
+  <issueManagement><system>GitHub</system><url>https://github.com/kladero-official/veratag-opencms-module/issues</url></issueManagement>
   <properties><revision>1.0.0</revision><maven.compiler.release>21</maven.compiler.release><project.build.sourceEncoding>UTF-8</project.build.sourceEncoding><project.build.outputTimestamp>2020-01-01T00:00:00Z</project.build.outputTimestamp></properties>
   <dependencyManagement><dependencies><dependency><groupId>com.fasterxml.jackson</groupId><artifactId>jackson-bom</artifactId><version>2.20.1</version><type>pom</type><scope>import</scope></dependency></dependencies></dependencyManagement>
   <dependencies>

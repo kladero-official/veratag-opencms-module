@@ -25,7 +25,7 @@ public final class WorkplaceAppConfiguration implements I_CmsWorkplaceAppConfigu
 
     @Override
     public String getHelpText(Locale locale) {
-        return "Manage verifiable content disclosures.";
+        return "Language-aware AI content disclosures, synchronized with the vera[tag] platform.";
     }
 
     @Override

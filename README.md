@@ -116,7 +116,7 @@ Keep the key. Without it, saved credentials cannot be read. Never commit it.
 
 ### 2. Install the module
 
-1. Download `veratag-opencms-module-<version>.zip` from the [GitHub releases page](https://github.com/kladero/veratag-opencms-module/releases), or [build it yourself](#build-from-source).
+1. Download `veratag-opencms-module-<version>.zip` from the [GitHub releases page](https://github.com/kladero-official/veratag-opencms-module/releases), or [build it yourself](#build-from-source).
 2. Import the ZIP with the **Modules** app of the Workplace (or `importModule` in the OpenCms shell).
 3. Add the delivery filter to `WEB-INF/web.xml`, **before the other filter mappings**:
 
@@ -342,7 +342,7 @@ The key file and data directory must stay owner-only. Some platforms add group a
 
 ## Contributing and reporting issues
 
-Please [open an issue](https://github.com/kladero/veratag-opencms-module/issues) for bug reports. Include your OpenCms and Java versions, the module version, the affected page or feature and steps to reproduce. **Redact all credentials and personal data.** Release notes are in the [changelog](docs/CHANGELOG.md).
+Please [open an issue](https://github.com/kladero-official/veratag-opencms-module/issues) for bug reports. Include your OpenCms and Java versions, the module version, the affected page or feature and steps to reproduce. **Redact all credentials and personal data.** Release notes are in the [changelog](docs/CHANGELOG.md).
 
 **Security issues:** Please report suspected vulnerabilities privately to Kladero GmbH through the [official company website](https://kladero.com), rather than publicly disclosing exploit details in an issue.
 
